@@ -38,6 +38,7 @@ import type {
   FloodFillOptions,
   MorphologicalGradientOptions,
   OpenOptions,
+  PullWireOptions,
   SolidFillOptions,
   TopHatOptions,
 } from './morphology/index.ts';
@@ -50,6 +51,7 @@ import {
   floodFill,
   morphologicalGradient,
   open,
+  pullWire,
   solidFill,
   topHat,
 } from './morphology/index.ts';
@@ -627,6 +629,15 @@ export class Mask {
    */
   public solidFill(options?: SolidFillOptions): Mask {
     return solidFill(this, options);
+  }
+
+  /**
+   * Reduce the filled regions of the mask to a one-pixel-wide wire.
+   * @param options - Pull wire options.
+   * @returns The thinned mask.
+   */
+  public pullWire(options?: PullWireOptions): Mask {
+    return pullWire(this, options);
   }
 
   // DRAW

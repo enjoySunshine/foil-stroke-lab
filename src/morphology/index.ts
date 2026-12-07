@@ -9,3 +9,4 @@ export * from './clearBorder.ts';
 export * from './cannyEdgeDetector.ts';
 export * from './floodFill.ts';
 export * from './solidFill.ts';
+export * from './pullWire.ts';
